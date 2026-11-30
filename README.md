@@ -50,6 +50,9 @@ The application contains two modules: User Frontend and Admin Backend.
 **Project Status:**
 
 **Currently In Progress.**
-Developer
 
-Ooha Shathish
+Developer
+Paradarami Ooha.
+
+
+
