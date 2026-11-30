@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout page</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body class="Checkoutpage">
+    <div class="checkoutcontainer">
+        <h1>CheckOut</h1>
+        <h2>Order Summary</h2>
+        <div id="checkout-items"></div>
+        <h2>Delivery information</h2>
+        
+        <form id="checkoutform">
+            <label> Customer name</label><input type="text" placeholder="Enter Customer name" required>
+            <label> Email address</label><input type="email" placeholder="Enter Customer Email address" required>
+            <label> Mobile Number</label><input type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="Enter Customer phone number" required>
+            <label> Delivery Address</label><textarea  placeholder="Enter delivery address" required></textarea>
+            <button>Place Order</button>
+
+        </form>
+    </div>
+    <script src="checkout.js"></script>
+</body>
+
+</html>

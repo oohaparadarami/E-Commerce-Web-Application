@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <title>E-Commerce</title>
+</head>
+
+<body>
+    <div id="topbar">
+
+
+        <h2> <i class="fa fa-shopping-cart" aria-hidden="true"></i>ShopEase</h2>
+        <button>Home</button>
+        <button>Products</button>
+        <button>Categories</button>
+        <button onclick="gotocheckoutpage()">Orders</button>
+        <button>About</button>
+        <input type="text" id="search" placeholder="Search for Products">
+        <span id="cart">
+            <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+            <span id="cartcount">0</span>
+        </span>
+        <i class="fa fa-user" aria-hidden="true"></i>
+        <i class="fa fa-heart" aria-hidden="true"></i>
+    </div>
+    <div class="cart-items"></div>
+    <div id="scrolling">
+        <div class="offers">
+            <div class="newoffers" id="offer1">
+                <h3>Mega Sale is live</h3>
+                <h2>50% offers sale</h2>
+                <p>Sale live tonight</p>
+            </div>
+            <div class="newoffers" id="offer2">
+                <h3>Mega Sale is live</h3>
+                <h2>50% offers sale</h2>
+                <p>Sale live tonight</p>
+            </div>
+            <div class="newoffers" id="offer3">
+                <h3>Mega Sale is live</h3>
+                <h2>50% offers sale</h2>
+                <p>Sale live tonight</p>
+            </div>
+
+
+
+
+        </div>
+
+    </div>
+    <div id="thirddivision">
+        <p><i class="fa fa-truck" aria-hidden="true"></i><b>Free Shipping</b></p>
+        <p><i class="fa fa-lock" aria-hidden="true"></i><b>Secure Payment</b></p>
+        <p><i class="fa fa-refresh" aria-hidden="true"></i><b>Easy Returns</b></p>
+        <p><i class="fa fa-headphones" aria-hidden="true"></i><b>24/7 Support</b></p>
+
+
+    </div>
+
+    <div class="maincontent">
+        <div class="Categories">
+            <div id="categheading">
+                <h3>Categories</h3>
+            </div>
+            <button data-category="All">All Products</button>
+            <button data-category="Electronics">Electronics</button>
+            <button data-category="Fashion">Fashion</button>
+            <button data-category="home">Home & Kitchen</button>
+            <button data-category="Beauty">Beauty&personal</button>
+            <button data-category="Books">Books</button>
+            <button data-category="sports">Sports</button>
+        </div>
+        <div>
+            <div id="sortingbar">
+                <h2>Featured Products</h2>
+                <select class="sortingproducts">
+                    <option value="">Sort</option>
+                    <option value="hightolow">Prices:High to Low</option>
+                    <option value="lowtohigh">Prices:Low to High </option>
+                    <option value="atoz">Name:A-Z</option>
+                    <option value="ztoa">Name:Z-A</option>
+                </select>
+            </div>
+            <div id="container">
+                <div class="Product-card" data-category="Electronics">
+                    <img src="images/head.jpg" alt="Wireless Headphones">
+                    <h3>Wireless Headphones</h3>
+                    <p class="price">2,499/-</p>
+                    <button class="cart"><b>Add to Cart</b></button>
+                </div>
+                <div class="Product-card" data-category="Electronics">
+                    <img src="images/smart watch.jpg" alt="Smart watch">
+                    <h3>Smart watch</h3>
+                    <p class="price">1,999/-</p>
+                    <button class="cart"><b>Add to Cart</b></button>
+                </div>
+                <div class="Product-card" data-category="Electronics">
+                    <img src="images/laptop.webp" alt="laptop">
+                    <h3>Laptop</h3>
+                    <p class="price">72,499/-</p>
+                    <button class="cart"><b>Add to Cart</b></button>
+                </div>
+                <div class="Product-card" data-category="Electronics">
+                    <img src="images/buds.jpg" alt="Wireless buds">
+                    <h3>Wireless buds</h3>
+                    <p class="price">1,399/-</p>
+                    <button class="cart"><b>Add to Cart</b></button>
+                </div>
+                <div class="Product-card" data-category="Books">
+                    <img src="images/book.jpg" alt="Book">
+                    <h3>Wing of fire</h3>
+                    <p class="price">399/-</p>
+                    <button class="cart"><b>Add to Cart</b></button>
+                </div>
+                <div class="Product-card" data-category="Beauty">
+                    <img src="images/lipstick.jpg" alt="lipstick">
+                    <h3>Revlon Lipstick</h3>
+                    <p class="price">599/-</p>
+                    <button class="cart"><b>Add to Cart</b></button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+<footer class="footer">
+    <div id="section1"><h1>ShopEASE</h1>
+        <p>Your one-step shop for electronics,fashion,home essentials and more</p>
+        <p><i class="fa-regular fa-truck"></i><b>Fast Delivery</b></p>
+        <p><i class="fa-solid fa-fingerprint"></i><b>Secure Payments</b></p>
+    </div>
+    <div id="section2"><h2>Quick Links</h2>
+        <a href="">About</a>    
+        <a href="">Contact Us</a>
+        <a href="">Careers</a>
+        <a href="">Blog</a>
+    </div>
+    <div id="section3"><h2>Customersupport</h2>
+        <P>Help Center</P>
+        <P>Returns & Refurns</P>
+        <P>Order TracKing</P>
+        <P>FAQs</P>
+    </div>
+    <div id="section3">
+        <h2>Privacy Policy</h2>
+         <P>Terms and conditions</P>
+        <P>shopping Policy</P>
+        <P>Cancellation Policy</P>
+    </div>
+</footer>
+
+</html>

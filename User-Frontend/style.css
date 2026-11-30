@@ -1,0 +1,238 @@
+#topbar{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    height: 40px;
+    width: 100%;
+    background-color: green;
+    justify-content: space-around;
+}
+#topbar img{
+    height: 30px;
+    width: 30px;
+}
+button{
+    height: 30px;
+    width: auto;
+    border-radius: 7px;
+    border: none;
+    background-color:transparent;
+    color: antiquewhite;
+    font-size: 17px;
+}
+button:hover{
+    background-color: aqua;
+    color: black;
+    cursor: pointer;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+}
+#topbar input{
+    background-color: rgb(250, 237, 244);
+    border-radius: 20px;
+    border-color: black;
+    border: 1px;
+    height: 35px;
+    padding-left: 40px;
+    color: black;
+}
+#scrolling{
+    height: 200px;
+    padding-top: 40px;
+    width: 100%;
+    background-color: turquoise;
+    padding-left: 10px;
+    border-radius: 6px;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+#thirddivision{
+    display: flex;
+    height: 50px;
+    width: 100%;
+    padding-left: 10px;
+    gap: 50px;
+    justify-content: space-around;
+    text-align: center;
+    margin-top: 10px;
+    background-color: aquamarine;
+    font-size: 18px;
+}
+.Categories{
+    height: 350px;
+    width: 200px;
+    background-color: rgb(111, 187, 186);
+    padding:0;
+    margin: 0;
+    border-radius: 6px;
+    margin-top: 5px;
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+#sortingbar{
+    display: flex;
+    color: black;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.sortingproducts{
+    border-radius: 4px;
+    
+}
+#categheading{
+    height: 40px;
+    background-color: darkgreen;
+    padding-left: 10px;
+    text-align: left;
+    padding-top: 0px;
+    
+}
+.Categories button{
+    display: block;
+    margin-top: 12px;
+    border: none;
+    border-radius: 15pxs;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+    padding: 0;
+}
+.maincontent{
+    display: flex;
+    gap: 30px;
+    
+}
+img{
+    height:130px;
+    width:100%;
+    border-radius: 6px;
+}
+.Product-card{
+    box-shadow: 0px 3px 8px ;
+    border-radius: 6px;
+    border-color: azure;
+    text-align: center;
+    height: 270px;
+    width: 270px;
+    
+}
+.Product-card button{
+    color: black;
+    
+    
+}
+#container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.price{
+    color: rgb(15, 86, 8);
+    font-weight: bold;
+    font-size: 20px;
+}
+#cart{
+    position: relative;
+}
+#cartcount{
+    position: absolute;
+    top:-10px;
+    right:-15px;
+}
+.offers{
+    display: flex;
+    gap:50px;
+    transform: translateY(-30px);
+   
+}
+.newoffers{
+    width: 600px;
+    border-radius: 7px;
+    box-shadow: 0px 3px 5px;
+    background-color: antiquewhite;
+    height: 210px;
+}
+#offer1{
+    background-image: url("images/bg1.avif");
+
+}
+#offer2{
+    background-image: url("images/bg3.jpg");
+}
+#offer3{
+    background-image: url("images/bg2.jpg");
+
+}
+.offers{
+    display:flex;
+    width: 100%;
+    align-items: stretch;
+    height: 100%;
+    transition: transform 0.5s ease;
+    margin-top: 0;
+    padding-top: 0;
+}
+#scrolling{
+    overflow: hidden;
+    width: 100%;
+    height: 220px;
+    
+}
+.newoffers{
+    flex: 0 0 100%;
+    height: 220px;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    position: relative;
+    box-sizing: border-box;
+    color: wheat;
+}
+.footer{
+    background-color: rgb(25, 3, 61);
+    height: 400px;
+    width: 100%;
+    color: beige;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+#section2{
+   display: flex;
+   flex-direction:column;
+}
+#section2 a{
+   color: white;
+   font-size: 20px;
+}
+cart-items{
+    display:none;
+}
+.quantity-controls{
+    color: rgb(93, 23, 23);
+    border-radius: 5px;
+    cursor: pointer;
+    background-color:#087f8c;
+    border: none;
+    padding: 8px 15px;
+    display: inline;
+}
+.cart-item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+    margin: 15px;
+
+}
+#price{
+    text-align: right;
+    padding: 29px;
+    color: #087f8c;
+}

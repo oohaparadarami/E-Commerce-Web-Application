@@ -1,0 +1,48 @@
+body{
+    background-color: aquamarine;
+}
+.checkoutcontainer h1{
+    text-align: center;
+    color: #087f8c;
+}
+.checkoutcontainer h2{
+   margin-bottom: 20px;
+}
+.checkoutcontainer label{
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+.checkoutcontainer{
+    margin: 50px auto;
+    width: 450px;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px;
+}
+.checkoutcontainer input,.checkoutcontainer textarea{
+    width: 100%;
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+}
+.checkoutcontainer textarea{
+    height: 100px;
+    resize: vertical;
+}
+.checkoutcontainer button{
+    height: 40px;
+    margin-top: 20px;
+    background-color: #087f8c;
+    width:100%;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+}
+.checkoutcontainer button:hover{
+    background-color: #0fc42d;
+
+}
